@@ -7,11 +7,9 @@
 <p align="center">
   <a href="https://portifolio-bgkauan.vercel.app/"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-0b1220?style=for-the-badge&logo=vercel&logoColor=38bdf8" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/kauan-borges-079074370/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=38bdf8" /></a>
+  <a href="https://www.linkedin.com/in/kauan-borges-079074370/"><img alt="LinkedIn" src="assets/linkedin.svg" /></a>
   &nbsp;
   <a href="https://github.com/kauanbg-dev"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0b1220?style=for-the-badge&logo=github&logoColor=38bdf8" /></a>
-  &nbsp;
-  <a href="https://www.instagram.com/eukauan.dev/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-0b1220?style=for-the-badge&logo=instagram&logoColor=38bdf8" /></a>
   &nbsp;
   <a href="mailto:kauanbg.dev@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-0b1220?style=for-the-badge&logo=gmail&logoColor=38bdf8" /></a>
 </p>
