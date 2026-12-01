@@ -35,13 +35,13 @@
       </div>
     </td>
     <td width="50%" valign="top">
-      <a href="https://bg-finance.onrender.com/">
+      <a href="https://bgfinancee.vercel.app/">
         <img src="assets/bg-finance.png" alt="Painel do BG Finance com receitas, despesas e saldo." width="100%" />
       </a>
       <h3 align="center">BG Finance</h3>
       <p align="center">Controle financeiro com login, gráficos mensais e exportação.</p>
       <div align="center">
-        <a href="https://bg-finance.onrender.com/">Site</a>
+        <a href="https://bgfinancee.vercel.app/">Site</a>
         &nbsp;·&nbsp;
         <a href="https://github.com/kauanbg-dev/bg-finance">Código</a>
       </div>
